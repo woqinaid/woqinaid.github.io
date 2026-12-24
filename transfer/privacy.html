@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-title-zh="隐私政策 - 手机搬家" data-title-en="Privacy Policy - Phone Mover">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>隐私政策 - 手机搬家</title>
+  <style>
+    body { margin: 0; background: #100E0C; color: #F3EFE6; font: 16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif; }
+    main { max-width: 720px; margin: 0 auto; padding: 36px 24px 72px; }
+    a { color: #C4A46A; }
+    h1 { font-weight: 400; font-size: 36px; letter-spacing: 0.04em; }
+    h2 { font-weight: 500; font-size: 18px; margin-top: 32px; }
+    p, li { color: rgba(243, 239, 230, 0.86); }
+    .muted { color: #9C968B; }
+    .topbar { display: flex; justify-content: flex-end; align-items: center; margin-bottom: 8px; }
+    .lang { background: #1A1714; color: #F3EFE6; border: 1px solid #C4A46A; border-radius: 8px; padding: 6px 10px; font: inherit; font-size: 14px; }
+    html[lang="zh-CN"] .en, html[lang="en"] .zh { display: none; }
+  </style>
+  <script>
+    (function () {
+      var KEY = "shoujibanjia.lang";
+      function apply(lang) {
+        var en = lang === "en";
+        document.documentElement.lang = en ? "en" : "zh-CN";
+        document.title = document.documentElement.getAttribute(en ? "data-title-en" : "data-title-zh");
+        var sel = document.getElementById("lang");
+        if (sel) sel.value = en ? "en" : "zh";
+      }
+      var saved = null;
+      try { saved = localStorage.getItem(KEY); } catch (e) {}
+      apply(saved === "en" ? "en" : "zh");
+      document.addEventListener("DOMContentLoaded", function () {
+        apply(saved === "en" ? "en" : "zh");
+        var sel = document.getElementById("lang");
+        sel.addEventListener("change", function () {
+          saved = sel.value;
+          try { localStorage.setItem(KEY, saved); } catch (e) {}
+          apply(saved);
+        });
+      });
+    })();
+  </script>
+</head>
+<body>
+<main>
+  <div class="topbar">
+    <select id="lang" class="lang" aria-label="语言 / Language">
+      <option value="zh">中文</option>
+      <option value="en">English</option>
+    </select>
+  </div>
+<div class="zh" lang="zh-CN">
+  <p class="muted">手机搬家</p>
+  <h1>隐私政策</h1>
+  <p class="muted">生效日期：2026年11月9日</p>
+  <p>本政策说明「手机搬家」（Bundle ID：lightning.fast.transfer，以下简称「本应用」）如何处理信息。联系邮箱：<a href="mailto:woqinaid@126.com">woqinaid@126.com</a>。</p>
+
+  <h2>我们处理哪些信息</h2>
+  <p>本应用不要求注册账号。只有在你使用对应功能时，才会向系统申请权限。</p>
+  <ul>
+    <li>相机：用于新机扫描二维码。</li>
+    <li>照片和视频：用于旧机选择要发送的图片、视频和实况照片，以及新机保存到相册。</li>
+    <li>通讯录：用于选择联系人并写入新机通讯录。</li>
+    <li>日历和提醒事项：用于读取旧机上的日程、待办，并写入新机。</li>
+    <li>本地网络：用于在同一 Wi-Fi 下传输。</li>
+    <li>面容或设备密码：用于打开应用内私密空间，或确认选择系统隐藏的照片和视频。</li>
+  </ul>
+
+  <h2>传输如何进行</h2>
+  <p>照片、视频、通讯录、日历、提醒事项和私密空间内容，只在你指定的两台设备之间、通过局域网传输。这些内容不会上传到开发者的服务器。</p>
+  <p>系统隐藏的照片和视频在确认后才会发送，保存到新机后仍写入系统隐藏相册。应用内私密空间的文件保存在本机应用目录中，并排除备份。卸载应用会删除私密空间中的内容，且无法恢复。私密空间密码只以盐和哈希保存在本机钥匙串，不会随文件发送到另一台设备。</p>
+
+  <h2>订阅</h2>
+  <p>通讯录可以免费传输。图片、视频、日历、提醒事项、隐藏项目、私密空间和电脑传输需要通过 Apple 订阅会员。购买、试用和续费由 Apple 处理，本应用不收集你的银行卡或 Apple ID 密码。订阅状态由 App Store 的购买凭证在本机确认。</p>
+
+  <h2>统计</h2>
+  <p>本应用使用友盟统计，仅用于统计应用启动和订阅相关事件，包括事件名称、应用版本和设备标识。这些信息只用于产品分析，不用于跨 App 或跨网站追踪，不用于广告，也不出售。</p>
+
+  <h2>保存期限</h2>
+  <p>传输过程中的临时文件会在完成后不再用于发送。新机上由你确认写入相册、通讯录、日历或提醒事项的内容，保存在对应的系统应用中。私密空间内容保存在本应用内，直到你删除或卸载应用。</p>
+
+  <h2>你的选择</h2>
+  <p>你可以拒绝某项权限，对应功能将不可用，其他功能仍可使用。已授权的权限可在 iOS 设置中关闭。订阅可在系统设置的 Apple ID 订阅中取消。</p>
+
+  <h2>儿童</h2>
+  <p>本应用不面向 13 岁以下儿童，也不会故意收集儿童的个人信息。</p>
+
+  <h2>政策更新</h2>
+  <p>政策更新后，会替换本页内容并修改生效日期。继续使用本应用即表示你了解更新后的政策。</p>
+  <p><a href="terms.html">用户协议</a> · <a href="support.html">技术支持</a></p>
+</div>
+<div class="en" lang="en">
+  <p class="muted">Phone Mover</p>
+  <h1>Privacy Policy</h1>
+  <p class="muted">Effective date: November 9, 2026</p>
+  <p>This policy explains how “Phone Mover” (Bundle ID: lightning.fast.transfer, referred to below as “this app”) handles information. Contact email: <a href="mailto:woqinaid@126.com">woqinaid@126.com</a>.</p>
+
+  <h2>Information we handle</h2>
+  <p>This app does not require an account. It asks the system for a permission only when you use the corresponding feature.</p>
+  <ul>
+    <li>Camera: used by the new phone to scan the QR code.</li>
+    <li>Photos and videos: used to select photos, videos, and Live Photos to send on the old phone, and to save them to Photos on the new phone.</li>
+    <li>Contacts: used to choose contacts and save them to Contacts on the new phone.</li>
+    <li>Calendar and Reminders: used to read events and to-dos on the old phone and save them to the new phone.</li>
+    <li>Local network: used to transfer data on the same Wi-Fi.</li>
+    <li>Face ID or device passcode: used to open the in-app Private Space, or to confirm selecting hidden photos and videos.</li>
+  </ul>
+
+  <h2>How transfers work</h2>
+  <p>Photos, videos, contacts, calendar events, reminders, and Private Space content are transferred only between the two devices you choose, over the local network. This content is not uploaded to the developer's servers.</p>
+  <p>Hidden photos and videos are sent only after you confirm. When saved on the new phone, they are still stored in the system Hidden album. Files in the in-app Private Space are stored in the app's folder on this device and excluded from backups. Uninstalling the app deletes Private Space content, which cannot be recovered. The Private Space passcode is stored on this device in the keychain only as a salt and hash, and is not sent with files to the other device.</p>
+
+  <h2>Subscriptions</h2>
+  <p>Contacts can be transferred for free. Photos, videos, calendars, reminders, hidden items, Private Space, and computer transfer require an Apple membership subscription. Purchases, trials, and renewals are handled by Apple; this app does not collect your bank card or Apple ID password. Subscription status is verified on this device using App Store purchase receipts.</p>
+
+  <h2>Analytics</h2>
+  <p>This app uses Umeng analytics only to count app launches and subscription-related events, including event names, app version, and device identifiers. This information is used only for product analytics, not for tracking across apps or websites, not for advertising, and is not sold.</p>
+
+  <h2>Retention</h2>
+  <p>Temporary files created during a transfer are no longer used for sending once it finishes. Content you choose to save to Photos, Contacts, Calendar, or Reminders on the new phone is stored in the corresponding system app. Private Space content stays in this app until you delete it or uninstall the app.</p>
+
+  <h2>Your choices</h2>
+  <p>You can deny any permission; the corresponding feature will be unavailable, and other features will still work. Granted permissions can be turned off in iOS Settings. Subscriptions can be canceled in Settings under your Apple ID subscriptions.</p>
+
+  <h2>Children</h2>
+  <p>This app is not directed at children under 13 and does not knowingly collect children's personal information.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>When this policy is updated, this page will be replaced and the effective date changed. Continued use of this app means you understand the updated policy.</p>
+  <p><a href="terms.html">Terms of Use</a> · <a href="support.html">Support</a></p>
+</div>
+</main>
+</body>
+</html>

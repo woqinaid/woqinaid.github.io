@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-title-zh="技术支持 - 手机搬家" data-title-en="Support - Phone Mover">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>技术支持 - 手机搬家</title>
+  <style>
+    body { margin: 0; background: #100E0C; color: #F3EFE6; font: 16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif; }
+    main { max-width: 720px; margin: 0 auto; padding: 36px 24px 72px; }
+    a { color: #C4A46A; }
+    h1 { font-weight: 400; font-size: 36px; letter-spacing: 0.04em; }
+    h2 { font-weight: 500; font-size: 18px; margin-top: 32px; }
+    p, li { color: rgba(243, 239, 230, 0.86); }
+    .muted { color: #9C968B; }
+    .topbar { display: flex; justify-content: flex-end; align-items: center; margin-bottom: 8px; }
+    .lang { background: #1A1714; color: #F3EFE6; border: 1px solid #C4A46A; border-radius: 8px; padding: 6px 10px; font: inherit; font-size: 14px; }
+    html[lang="zh-CN"] .en, html[lang="en"] .zh { display: none; }
+  </style>
+  <script>
+    (function () {
+      var KEY = "shoujibanjia.lang";
+      function apply(lang) {
+        var en = lang === "en";
+        document.documentElement.lang = en ? "en" : "zh-CN";
+        document.title = document.documentElement.getAttribute(en ? "data-title-en" : "data-title-zh");
+        var sel = document.getElementById("lang");
+        if (sel) sel.value = en ? "en" : "zh";
+      }
+      var saved = null;
+      try { saved = localStorage.getItem(KEY); } catch (e) {}
+      apply(saved === "en" ? "en" : "zh");
+      document.addEventListener("DOMContentLoaded", function () {
+        apply(saved === "en" ? "en" : "zh");
+        var sel = document.getElementById("lang");
+        sel.addEventListener("change", function () {
+          saved = sel.value;
+          try { localStorage.setItem(KEY, saved); } catch (e) {}
+          apply(saved);
+        });
+      });
+    })();
+  </script>
+</head>
+<body>
+<main>
+  <div class="topbar">
+    <select id="lang" class="lang" aria-label="语言 / Language">
+      <option value="zh">中文</option>
+      <option value="en">English</option>
+    </select>
+  </div>
+<div class="zh" lang="zh-CN">
+  <p class="muted">手机搬家</p>
+  <h1>技术支持</h1>
+  <p>如果传输、订阅或私密空间遇到问题，请发邮件到 <a href="mailto:woqinaid@126.com">woqinaid@126.com</a>。请在邮件中写上应用版本、系统版本，以及问题发生时的操作步骤。</p>
+
+  <h2>如何换机</h2>
+  <ol>
+    <li>两台 iPhone 连接同一个 Wi-Fi。</li>
+    <li>旧机点「旧机」，选择要发送的资料。</li>
+    <li>新机点「新机」，扫描旧机上的二维码。</li>
+    <li>传输完成后，在新机确认写入相册、通讯录、日历或提醒事项。</li>
+  </ol>
+  <p>通讯录可以免费传输。图片、视频、日历、提醒事项、隐藏项目、私密空间和电脑传输需要会员。</p>
+
+  <h2>传不了或中途断开</h2>
+  <ul>
+    <li>确认两台设备都连着同一个 Wi-Fi，没有开启 VPN。</li>
+    <li>传输时请保持应用在前台，不要锁屏。</li>
+    <li>断开后，旧机可以点「继续发送」，只传未完成的项。</li>
+    <li>新机剩余空间不足时，请先删掉一部分内容再接收。</li>
+  </ul>
+
+  <h2>权限</h2>
+  <p>相机用于扫码，相册、通讯录、日历和提醒事项只在选择或写入对应资料时使用，本地网络用于传输。如果之前拒绝了权限，请到 iOS 设置中为本应用重新打开。</p>
+
+  <h2>订阅</h2>
+  <p>会员可在设置的「会员中心」购买或恢复。订阅通过 Apple ID 扣费，可在系统设置的订阅中取消。恢复购买请使用当时付款的同一个 Apple ID。</p>
+
+  <h2>私密空间</h2>
+  <p>私密空间密码遗忘后无法找回。卸载应用会删除其中的内容。新机收到私密内容后，需要在新机上单独设置密码。</p>
+
+  <p><a href="privacy.html">隐私政策</a> · <a href="terms.html">用户协议</a></p>
+</div>
+<div class="en" lang="en">
+  <p class="muted">Phone Mover</p>
+  <h1>Support</h1>
+  <p>If you have a problem with transfers, subscriptions, or Private Space, email <a href="mailto:woqinaid@126.com">woqinaid@126.com</a>. Please include the app version, your system version, and the steps you took when the problem happened.</p>
+
+  <h2>How to switch phones</h2>
+  <ol>
+    <li>Connect both iPhones to the same Wi-Fi.</li>
+    <li>On the old phone, tap “Old Phone” and choose the data to send.</li>
+    <li>On the new phone, tap “New Phone” and scan the QR code on the old phone.</li>
+    <li>When the transfer finishes, confirm on the new phone to save to Photos, Contacts, Calendar, or Reminders.</li>
+  </ol>
+  <p>Contacts can be transferred for free. Photos, videos, calendars, reminders, hidden items, Private Space, and computer transfer require a membership.</p>
+
+  <h2>Transfers fail or stop midway</h2>
+  <ul>
+    <li>Make sure both devices are on the same Wi-Fi and that no VPN is turned on.</li>
+    <li>Keep the app in the foreground during the transfer and do not lock the screen.</li>
+    <li>If the connection drops, tap “Continue Sending” on the old phone to send only the unfinished items.</li>
+    <li>If the new phone does not have enough free space, delete some content before receiving.</li>
+  </ul>
+
+  <h2>Permissions</h2>
+  <p>The camera is used to scan QR codes. Photos, Contacts, Calendar, and Reminders are used only when you select or save the corresponding data, and the local network is used for transfers. If you denied a permission earlier, turn it back on for this app in iOS Settings.</p>
+
+  <h2>Subscriptions</h2>
+  <p>You can buy or restore a membership from “Membership” in Settings. Subscriptions are charged to your Apple ID and can be canceled in Settings under Subscriptions. To restore purchases, use the same Apple ID that paid for the subscription.</p>
+
+  <h2>Private Space</h2>
+  <p>A forgotten Private Space passcode cannot be recovered. Uninstalling the app deletes its contents. After the new phone receives private content, you need to set a separate passcode on the new phone.</p>
+
+  <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a></p>
+</div>
+</main>
+</body>
+</html>
