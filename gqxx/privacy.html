@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>隐私政策 · 电子琴模拟</title>
+  <style>
+    :root { --bg:#0f0e0c; --paper:#1a1714; --ink:#f5efe6; --muted:#a89880; --line:#2a241c; --accent:#db9438; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Noto Sans SC",sans-serif; background:var(--bg); color:var(--ink); line-height:1.75; }
+    header { display:flex; justify-content:flex-end; padding:16px 22px 0; }
+    select { background:var(--paper); color:var(--ink); border:1px solid var(--line); border-radius:10px; padding:8px 12px; }
+    main { max-width:760px; margin:0 auto; padding:24px 22px 80px; }
+    .card { background:var(--paper); border:1px solid var(--line); border-radius:20px; padding:36px 32px; }
+    h1 { font-size:28px; margin:0 0 8px; }
+    .meta { color:var(--muted); font-size:14px; margin-bottom:28px; }
+    h2 { font-size:18px; margin:28px 0 10px; padding-top:8px; border-top:1px solid var(--line); }
+    h2:first-of-type { border-top:0; padding-top:0; }
+    p,li { margin:0 0 12px; color:#d8cbb8; }
+    ul { padding-left:20px; margin:0 0 12px; }
+    a { color:var(--accent); }
+    .lang { display:none; }
+    .lang.active { display:block; }
+    footer { margin-top:28px; color:var(--muted); font-size:13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <label>
+      <select id="lang" aria-label="Language">
+        <option value="zh-Hans">中文（简体）</option>
+        <option value="zh-Hant">中文（繁體）</option>
+        <option value="en">English</option>
+      </select>
+    </label>
+  </header>
+  <main>
+    <article class="card">
+      <div class="lang active" data-lang="zh-Hans">
+        <h1>电子琴模拟 · 隐私政策</h1>
+        <p class="meta">更新日期：2026 年 12 月 25 日 · 适用版本：3.0 · 联系邮箱：woqinaid@126.com</p>
+        <h2>引言</h2>
+        <p>电子琴模拟（以下简称「本应用」）由开发者在您的设备上提供离线钢琴入门学习、落键跟弹与多乐器键盘模拟功能。本应用不提供账号注册，不设立云端服务器，所有练习数据与录音默认仅保存在您的本机设备中。</p>
+        <h2>仅在本机保存的数据</h2>
+        <ul>
+          <li>练习进度与偏好：您自选的昵称、课程完成记录、连续练习天数、近 7 日练习时长、曲目最佳成绩、成就及键盘显示偏好，保存在本机应用沙盒（UserDefaults）。</li>
+          <li>本机演奏录音：当您主动在琴房点击录制时，合成演奏音频仅保存在本机应用沙盒的文档目录（Documents），可供您回放或左滑删除。</li>
+        </ul>
+        <h2>我们不收集的信息</h2>
+        <p>本应用不收集姓名、手机号、邮箱、地理位置或设备识别码（IDFA），不申请麦克风、相机、相册或定位权限，不接入任何第三方统计、广告或追踪 SDK，也不进行跨应用追踪。本应用为免费工具，不包含应用内购买或自动续费订阅。</p>
+        <h2>数据存储、删除与未成年人保护</h2>
+        <p>所有数据仅存储在您的设备沙盒内，不会上传至开发者或任何第三方服务器。您可以随时在应用内「我的 → 设置」中清除本地学习记录、删除单条录音或撤回协议同意；卸载本应用将彻底清除沙盒中的全部数据。若您未满 14 周岁，请在监护人指导下阅读本政策并使用本应用。</p>
+        <h2>联系我们</h2>
+        <p>如对本隐私政策有任何疑问或建议，请发送邮件至 <a href="mailto:woqinaid@126.com">woqinaid@126.com</a>。</p>
+        <footer>相关链接：<a href="support.html">技术支持</a> · <a href="index.html">电子琴模拟</a></footer>
+      </div>
+      <div class="lang" data-lang="zh-Hant">
+        <h1>電子琴模擬 · 隱私政策</h1>
+        <p class="meta">更新日期：2026 年 12 月 25 日 · 適用版本：3.0 · 聯絡信箱：woqinaid@126.com</p>
+        <h2>引言</h2>
+        <p>電子琴模擬（以下簡稱「本應用」）由開發者在您的裝置上提供離線鋼琴入門學習、落鍵跟彈與多樂器鍵盤模擬功能。本應用不提供帳號註冊，不設立雲端伺服器，所有練習資料與錄音預設僅保存在您的本機裝置中。</p>
+        <h2>僅在本機保存的資料</h2>
+        <ul>
+          <li>練習進度與偏好：您自選的暱稱、課程完成紀錄、連續練習天數、近 7 日練習時長、曲目最佳成績、成就與鍵盤顯示偏好，保存在本機應用沙盒（UserDefaults）。</li>
+          <li>本機演奏錄音：當您主動於琴房點擊錄製時，合成演奏音訊僅保存在本機應用沙盒的文件目錄（Documents），可供您回放或左滑刪除。</li>
+        </ul>
+        <h2>我們不收集的資訊</h2>
+        <p>本應用不收集姓名、手機號碼、電子郵件、地理位置或裝置識別碼（IDFA），不申請麥克風、相機、相簿或定位權限，不接入任何第三方統計、廣告或追蹤 SDK，也不進行跨應用追蹤。本應用為免費工具，不包含應用內購買或自動續費訂閱。</p>
+        <h2>資料儲存、刪除與未成年人保護</h2>
+        <p>所有資料僅儲存在您的裝置沙盒內，不會上傳至開發者或任何第三方伺服器。您可隨時於應用內「我的 → 設定」清除本地學習紀錄、刪除單筆錄音或撤回協議同意；移除本應用將徹底刪除沙盒中的全部資料。若您未滿 14 週歲，請在監護人指導下閱讀本政策並使用本應用。</p>
+        <h2>聯絡我們</h2>
+        <p>如對本隱私政策有任何疑問或建議，請寄信至 <a href="mailto:woqinaid@126.com">woqinaid@126.com</a>。</p>
+        <footer>相關連結：<a href="support.html">技術支援</a> · <a href="index.html">電子琴模擬</a></footer>
+      </div>
+      <div class="lang" data-lang="en">
+        <h1>Digital Piano · Privacy Policy</h1>
+        <p class="meta">Updated: December 25, 2026 · Version: 3.0 · Contact: woqinaid@126.com</p>
+        <h2>Overview</h2>
+        <p>Digital Piano - Keyboard Sim ("the App") provides offline piano starter lessons, falling-note follow-play, and synthesized keyboard practice directly on your device. The App requires no account, runs without a developer backend, and keeps all practice data strictly on your device.</p>
+        <h2>Data Stored Locally on Your Device</h2>
+        <ul>
+          <li>Learning progress and preferences: Your optional nickname, completed lessons, daily streak, 7-day practice time, personal best scores, unlocked achievements, and keyboard display preferences are stored locally in the app sandbox (UserDefaults).</li>
+          <li>Local recordings: When you choose to record your synthesized performance in the Studio, audio files are saved only in the app sandbox Documents folder on your device and can be played back or deleted anytime.</li>
+        </ul>
+        <h2>Information We Do Not Collect</h2>
+        <p>The App does not collect your name, phone number, email address, location, or advertising identifier (IDFA). It does not request microphone, camera, photo library, or location permissions, integrates no third-party analytics, advertising, or tracking SDKs, and performs no cross-app tracking. The App is free and contains no in-app purchases or subscriptions.</p>
+        <h2>Storage, Deletion &amp; Minors</h2>
+        <p>All data stays on your device and is never uploaded to developer or third-party servers. You can clear local progress, delete individual recordings, or withdraw consent anytime under Me &gt; Settings. Deleting the App permanently removes all sandbox data. Minors under 14 should review this policy and use the App under guardian guidance.</p>
+        <h2>Contact Us</h2>
+        <p>If you have questions about this Privacy Policy, please email <a href="mailto:woqinaid@126.com">woqinaid@126.com</a>.</p>
+        <footer>Links: <a href="support.html">Support</a> · <a href="index.html">Digital Piano</a></footer>
+      </div>
+    </article>
+  </main>
+  <script>
+    const sel = document.getElementById('lang');
+    const key = 'gqxx-lang';
+    const saved = localStorage.getItem(key);
+    if (saved) sel.value = saved;
+    function apply() {
+      localStorage.setItem(key, sel.value);
+      document.documentElement.lang = sel.value === 'en' ? 'en' : (sel.value === 'zh-Hant' ? 'zh-Hant' : 'zh-CN');
+      document.querySelectorAll('.lang').forEach(el => el.classList.toggle('active', el.dataset.lang === sel.value));
+    }
+    sel.addEventListener('change', apply); apply();
+  </script>
+</body>
+</html>
