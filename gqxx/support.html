@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>技术支持 · 电子琴模拟</title>
+  <style>
+    :root { --bg:#0f0e0c; --paper:#1a1714; --ink:#f5efe6; --muted:#a89880; --line:#2a241c; --accent:#db9438; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Noto Sans SC",sans-serif; background:var(--bg); color:var(--ink); line-height:1.75; }
+    header { display:flex; justify-content:flex-end; padding:16px 22px 0; }
+    select { background:var(--paper); color:var(--ink); border:1px solid var(--line); border-radius:10px; padding:8px 12px; }
+    main { max-width:760px; margin:0 auto; padding:24px 22px 80px; }
+    .card { background:var(--paper); border:1px solid var(--line); border-radius:20px; padding:36px 32px; }
+    h1 { font-size:28px; margin:0 0 8px; }
+    .meta { color:var(--muted); font-size:14px; margin-bottom:28px; }
+    h2 { font-size:18px; margin:28px 0 10px; padding-top:8px; border-top:1px solid var(--line); }
+    h2:first-of-type { border-top:0; padding-top:0; }
+    p,li { margin:0 0 12px; color:#d8cbb8; }
+    ul { padding-left:20px; margin:0 0 12px; }
+    a { color:var(--accent); }
+    .lang { display:none; }
+    .lang.active { display:block; }
+    footer { margin-top:28px; color:var(--muted); font-size:13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <label>
+      <select id="lang" aria-label="Language">
+        <option value="zh-Hans">中文（简体）</option>
+        <option value="zh-Hant">中文（繁體）</option>
+        <option value="en">English</option>
+      </select>
+    </label>
+  </header>
+  <main>
+    <article class="card">
+      <div class="lang active" data-lang="zh-Hans">
+        <h1>电子琴模拟 · 技术支持</h1>
+        <p class="meta">适用版本：3.0 · 联系邮箱：woqinaid@126.com</p>
+        <h2>联系我们</h2>
+        <p>如需使用帮助、反馈问题或咨询隐私相关事宜，请发送邮件至 <a href="mailto:woqinaid@126.com">woqinaid@126.com</a>。来信时欢迎注明设备型号、系统版本和具体现象，我们通常会在 2 个工作日内回复。</p>
+        <h2>常见问题</h2>
+        <ul>
+          <li><strong>按下琴键没有声音？</strong>请关闭设备侧边静音开关并调高媒体音量，确认琴房电源开关已打开，且没有其他应用正在独占音频通道。</li>
+          <li><strong>需要联网、注册或付费吗？</strong>不需要。本应用全部课程、曲库、跟弹与多乐器琴房均可完全离线免费使用，无账号登录，无内购订阅。</li>
+          <li><strong>如何切换横屏宽键或等待模式？</strong>在琴房或跟弹界面顶部工具栏即可一键切换「横屏」宽键、键位标注（音名/唱名/简化/隐藏）、速度、等待模式与 A-B 循环。</li>
+          <li><strong>录音和练习进度存在哪里？</strong>全部仅保存在本机沙盒中。可在「我的」左滑删除单条录音，或在「我的 → 设置」清除全部本地记录。</li>
+        </ul>
+        <footer>相关链接：<a href="privacy.html">隐私政策</a> · <a href="index.html">电子琴模拟</a></footer>
+      </div>
+      <div class="lang" data-lang="zh-Hant">
+        <h1>電子琴模擬 · 技術支援</h1>
+        <p class="meta">適用版本：3.0 · 聯絡信箱：woqinaid@126.com</p>
+        <h2>聯絡我們</h2>
+        <p>如需使用協助、回報問題或諮詢隱私相關事宜，請寄信至 <a href="mailto:woqinaid@126.com">woqinaid@126.com</a>。來信時歡迎註明裝置型號、系統版本與具體情況，我們通常會在 2 個工作日內回覆。</p>
+        <h2>常見問題</h2>
+        <ul>
+          <li><strong>按下琴鍵沒有聲音？</strong>請關閉裝置側邊靜音開關並調高媒體音量，確認琴房電源已開啟，且沒有其他應用正獨佔音訊通道。</li>
+          <li><strong>需要連網、註冊或付費嗎？</strong>不需要。本應用全部課程、曲庫、跟彈與多樂器琴房皆可完全離線免費使用，無帳號登入，無內購訂閱。</li>
+          <li><strong>如何切換橫向寬鍵或等待模式？</strong>於琴房或跟彈介面上方工具列即可一鍵切換「橫向」寬鍵、鍵位標註（音名/唱名/精簡/隱藏）、速度、等待模式與 A-B 循環。</li>
+          <li><strong>錄音與練習進度儲存在哪裡？</strong>全部僅保存在本機沙盒中。可於「我的」左滑刪除單筆錄音，或於「我的 → 設定」清除全部本地紀錄。</li>
+        </ul>
+        <footer>相關連結：<a href="privacy.html">隱私政策</a> · <a href="index.html">電子琴模擬</a></footer>
+      </div>
+      <div class="lang" data-lang="en">
+        <h1>Digital Piano · Support</h1>
+        <p class="meta">Version: 3.0 · Contact: woqinaid@126.com</p>
+        <h2>Contact Us</h2>
+        <p>For help, bug reports, or privacy questions, please email <a href="mailto:woqinaid@126.com">woqinaid@126.com</a>. Including your device model, iOS/iPadOS version, and a brief description helps us respond faster (typically within 2 business days).</p>
+        <h2>Frequently Asked Questions</h2>
+        <ul>
+          <li><strong>No sound when tapping keys?</strong> Turn off Silent Mode on your device, raise the media volume, make sure the Studio power toggle is on, and close other apps holding exclusive audio.</li>
+          <li><strong>Does it require internet, sign-in, or a subscription?</strong> No. All 16 lessons, 8 theory guides, 19 melodies, and 4 synthesized instruments work completely offline for free with no account and no in-app purchases.</li>
+          <li><strong>How do I use landscape wide keys, Wait Mode, or A-B Loop?</strong> Use the top toolbar in the Studio / Follow-Play screen to toggle Wide (landscape) mode, key label style (Pitch / Solfege / Minimal / Off), playback speed, Wait Mode, and A-B Repeat.</li>
+          <li><strong>Where are my recordings and progress stored?</strong> Strictly inside the app sandbox on your device. Swipe left on any recording under Me to delete it, or go to Me &gt; Settings to clear all local data.</li>
+        </ul>
+        <footer>Links: <a href="privacy.html">Privacy Policy</a> · <a href="index.html">Digital Piano</a></footer>
+      </div>
+    </article>
+  </main>
+  <script>
+    const sel = document.getElementById('lang');
+    const key = 'gqxx-lang';
+    const saved = localStorage.getItem(key);
+    if (saved) sel.value = saved;
+    function apply() {
+      localStorage.setItem(key, sel.value);
+      document.documentElement.lang = sel.value === 'en' ? 'en' : (sel.value === 'zh-Hant' ? 'zh-Hant' : 'zh-CN');
+      document.querySelectorAll('.lang').forEach(el => el.classList.toggle('active', el.dataset.lang === sel.value));
+    }
+    sel.addEventListener('change', apply); apply();
+  </script>
+</body>
+</html>
