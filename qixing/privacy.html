@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>隐私政策 · 七星播放器</title>
+  <style>
+    :root { --bg:#0f0e0c; --paper:#1a1714; --ink:#f5efe6; --muted:#a89880; --line:#2a241c; --accent:#db9438; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Noto Sans SC",sans-serif; background:var(--bg); color:var(--ink); line-height:1.75; }
+    header { display:flex; justify-content:flex-end; padding:16px 22px 0; }
+    select { background:var(--paper); color:var(--ink); border:1px solid var(--line); border-radius:10px; padding:8px 12px; }
+    main { max-width:760px; margin:0 auto; padding:24px 22px 80px; }
+    .card { background:var(--paper); border:1px solid var(--line); border-radius:20px; padding:36px 32px; }
+    h1 { font-size:28px; margin:0 0 8px; }
+    .meta { color:var(--muted); font-size:14px; margin-bottom:28px; }
+    h2 { font-size:18px; margin:28px 0 10px; padding-top:8px; border-top:1px solid var(--line); }
+    h2:first-of-type { border-top:0; padding-top:0; }
+    p,li { margin:0 0 12px; color:#d8cbb8; }
+    ul { padding-left:20px; margin:0 0 12px; }
+    a { color:var(--accent); }
+    .lang { display:none; }
+    .lang.active { display:block; }
+    footer { margin-top:28px; color:var(--muted); font-size:13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <label>
+      <select id="lang" aria-label="Language">
+        <option value="zh-Hans">简体中文</option>
+        <option value="zh-Hant">繁體中文</option>
+        <option value="en">English</option>
+      </select>
+    </label>
+  </header>
+  <main>
+    <article class="card">
+      <div class="lang active" data-lang="zh-Hans">
+        <h1>七星播放器 · 隐私政策</h1>
+        <p class="meta">更新日期：2026 年 12 月 26 日 · 适用版本：2.0 · 联系邮箱：woqinaid@126.com</p>
+        <h2>引言</h2>
+        <p>七星播放器（以下简称「本应用」）是一款在您的设备上离线运行的本地视频播放与编辑工具，提供本地媒体库播放、视频编辑与私密加密空间功能。本应用不提供账号注册，不设立开发者服务器，您的媒体文件和相关数据仅保存在您的设备本地。</p>
+        <h2>本应用提供的功能</h2>
+        <ul>
+          <li>本地视频播放：基于 Apple 原生 AVFoundation 播放您导入的本地视频，支持 MP4、MOV、M4V 格式。</li>
+          <li>本地视频编辑：提供视频裁剪、音频提取、视频变速、视频拼接、视频压缩 5 项工具，导出的成片集中保存在「制作完成文件」中，便于播放、分享或保存到相册。</li>
+          <li>私密加密空间：使用 4 至 6 位数字密码保护，可选用面容 ID 或触控 ID 解锁；应用切换到后台时会自动上锁，并在离开前台时以模糊遮罩遮挡界面内容。</li>
+        </ul>
+        <h2>仅在本机保存的数据</h2>
+        <ul>
+          <li>媒体文件：您从系统相册、「文件」App 或其他应用导入的视频，以及编辑导出的视频和音频成片，均复制并保存在本机应用沙盒内。</li>
+          <li>私密空间文件：移入私密加密空间的文件存放在应用沙盒内的独立目录中，该目录已设置为不参与 iCloud 备份。</li>
+          <li>私密空间密码：密码不会以明文保存。本应用将密码加盐后生成的哈希值保存在系统钥匙串（Keychain）中，仅用于在本机校验您输入的密码。</li>
+          <li>偏好设置：排序方式、视图样式、是否开启生物识别解锁等设置保存在本机。</li>
+        </ul>
+        <h2>权限说明</h2>
+        <ul>
+          <li>相册读取：仅在您主动选择「相册导入」或从相册选取要编辑的视频时使用，本应用不会在后台扫描或读取您的相册。</li>
+          <li>相册写入：仅在您主动将视频或编辑成片「保存到相册」时使用。</li>
+          <li>面容 ID / 触控 ID：仅在您为私密加密空间开启生物识别解锁后，由系统在本机完成验证。本应用无法获取您的面容或指纹数据。</li>
+          <li>本应用不申请麦克风、相机、定位或广告追踪权限。</li>
+        </ul>
+        <h2>我们不收集的信息</h2>
+        <p>本应用完全免费，不包含应用内购买或订阅，不含广告。本应用不接入任何第三方统计、分析、广告或追踪 SDK，不收集或上传您的个人信息、设备识别码或视频文件，也不进行跨应用追踪。播放、编辑和私密空间的全部处理均在设备本地完成。</p>
+        <h2>数据存储、删除与卸载</h2>
+        <p>所有媒体文件、编辑成片和私密空间文件仅存储在您的设备本地，不会上传至开发者或任何第三方。您可以随时在应用内删除单个文件，或在「设置」中清理缩略图与临时缓存。卸载本应用将清除应用沙盒内的全部本地数据；已保存到系统相册的文件不受卸载影响，可由您在相册中自行管理。</p>
+        <h2>未成年人保护</h2>
+        <p>若您未满 14 周岁，请在监护人指导下阅读本政策并使用本应用。</p>
+        <h2>联系我们</h2>
+        <p>如对本隐私政策有任何疑问或建议，请发送邮件至 <a href="mailto:woqinaid@126.com">woqinaid@126.com</a>。</p>
+        <footer>相关链接：<a href="support.html">技术支持</a> · <a href="/">开发者首页</a></footer>
+      </div>
+      <div class="lang" data-lang="zh-Hant">
+        <h1>七星播放器 · 隱私政策</h1>
+        <p class="meta">更新日期：2026 年 12 月 26 日 · 適用版本：2.0 · 聯絡信箱：woqinaid@126.com</p>
+        <h2>引言</h2>
+        <p>七星播放器（以下簡稱「本應用」）是一款在您的裝置上離線執行的本機影片播放與編輯工具，提供本機媒體庫播放、影片編輯與私密加密空間功能。本應用不提供帳號註冊，不設立開發者伺服器，您的媒體檔案和相關資料僅保存在您的裝置本機。</p>
+        <h2>本應用提供的功能</h2>
+        <ul>
+          <li>本機影片播放：基於 Apple 原生 AVFoundation 播放您匯入的本機影片，支援 MP4、MOV、M4V 格式。</li>
+          <li>本機影片編輯：提供影片裁剪、音訊提取、影片變速、影片拼接、影片壓縮 5 項工具，匯出的成片集中保存在「製作完成檔案」中，便於播放、分享或儲存到相簿。</li>
+          <li>私密加密空間：使用 4 至 6 位數字密碼保護，可選用 Face ID 或 Touch ID 解鎖；應用切換到背景時會自動上鎖，並在離開前景時以模糊遮罩遮擋介面內容。</li>
+        </ul>
+        <h2>僅在本機保存的資料</h2>
+        <ul>
+          <li>媒體檔案：您從系統相簿、「檔案」App 或其他應用匯入的影片，以及編輯匯出的影片和音訊成片，均複製並保存在本機應用沙盒內。</li>
+          <li>私密空間檔案：移入私密加密空間的檔案存放在應用沙盒內的獨立目錄中，該目錄已設定為不參與 iCloud 備份。</li>
+          <li>私密空間密碼：密碼不會以明文保存。本應用將密碼加鹽後產生的雜湊值保存在系統鑰匙圈（Keychain）中，僅用於在本機驗證您輸入的密碼。</li>
+          <li>偏好設定：排序方式、檢視樣式、是否開啟生物辨識解鎖等設定保存在本機。</li>
+        </ul>
+        <h2>權限說明</h2>
+        <ul>
+          <li>相簿讀取：僅在您主動選擇「相簿匯入」或從相簿選取要編輯的影片時使用，本應用不會在背景掃描或讀取您的相簿。</li>
+          <li>相簿寫入：僅在您主動將影片或編輯成片「儲存到相簿」時使用。</li>
+          <li>Face ID / Touch ID：僅在您為私密加密空間開啟生物辨識解鎖後，由系統在本機完成驗證。本應用無法取得您的面容或指紋資料。</li>
+          <li>本應用不申請麥克風、相機、定位或廣告追蹤權限。</li>
+        </ul>
+        <h2>我們不收集的資訊</h2>
+        <p>本應用完全免費，不包含 App 內購買或訂閱，不含廣告。本應用不接入任何第三方統計、分析、廣告或追蹤 SDK，不收集或上傳您的個人資訊、裝置識別碼或影片檔案，也不進行跨應用追蹤。播放、編輯和私密空間的全部處理均在裝置本機完成。</p>
+        <h2>資料儲存、刪除與移除</h2>
+        <p>所有媒體檔案、編輯成片和私密空間檔案僅儲存在您的裝置本機，不會上傳至開發者或任何第三方。您可以隨時在應用內刪除單個檔案，或在「設定」中清理縮圖與暫存快取。移除本應用將清除應用沙盒內的全部本機資料；已儲存到系統相簿的檔案不受移除影響，可由您在相簿中自行管理。</p>
+        <h2>未成年人保護</h2>
+        <p>若您未滿 14 週歲，請在監護人指導下閱讀本政策並使用本應用。</p>
+        <h2>聯絡我們</h2>
+        <p>如對本隱私政策有任何疑問或建議，請寄信至 <a href="mailto:woqinaid@126.com">woqinaid@126.com</a>。</p>
+        <footer>相關連結：<a href="support.html">技術支援</a> · <a href="/">開發者首頁</a></footer>
+      </div>
+      <div class="lang" data-lang="en">
+        <h1>Qixing Player · Privacy Policy</h1>
+        <p class="meta">Updated: December 26, 2026 · Version: 2.0 · Contact: woqinaid@126.com</p>
+        <h2>Overview</h2>
+        <p>Qixing Player ("the App") is an offline local video player and editor that runs on your device. It provides a local media library, video editing tools, and a Private Vault. The App requires no account and uses no developer server. Your media files and related data stay on your device.</p>
+        <h2>What the App Does</h2>
+        <ul>
+          <li>Local video playback: plays the local videos you import with Apple's native AVFoundation framework, supporting MP4, MOV, and M4V.</li>
+          <li>Local video editing: offers five tools — trim, extract audio, change speed, merge, and compress. Exported files are kept together under Finished Exports, where you can play, share, or save them to Photos.</li>
+          <li>Private Vault: protected by a 4- to 6-digit passcode, with optional Face ID or Touch ID unlocking. The vault locks automatically when the App moves to the background, and a blur overlay covers the screen when the App leaves the foreground.</li>
+        </ul>
+        <h2>Data Stored Only on Your Device</h2>
+        <ul>
+          <li>Media files: videos you import from Photos, the Files app, or other apps, along with videos and audio exported by the editing tools, are copied into the App's sandbox on your device.</li>
+          <li>Private Vault files: files moved into the Private Vault are kept in a separate folder inside the App sandbox, which is excluded from iCloud backup.</li>
+          <li>Vault passcode: your passcode is never stored in plain text. The App stores a salted hash of it in the system Keychain, used only to verify the passcode you enter on your device.</li>
+          <li>Preferences: settings such as sort order, view style, and whether biometric unlocking is enabled are stored on your device.</li>
+        </ul>
+        <h2>Permissions</h2>
+        <ul>
+          <li>Photo Library read access: used only when you choose to import from Photos or pick a video from Photos to edit. The App never scans or reads your library in the background.</li>
+          <li>Photo Library write access: used only when you choose to save a video or an edited file to Photos.</li>
+          <li>Face ID / Touch ID: used only after you enable biometric unlocking for the Private Vault, and verified by the system on your device. The App cannot access your face or fingerprint data.</li>
+          <li>The App does not request microphone, camera, location, or tracking permissions.</li>
+        </ul>
+        <h2>Information We Do Not Collect</h2>
+        <p>The App is completely free, with no in-app purchases, no subscriptions, and no ads. It integrates no third-party analytics, advertising, or tracking SDKs, does not collect or upload your personal information, device identifiers, or video files, and performs no cross-app tracking. All playback, editing, and vault processing happens locally on your device.</p>
+        <h2>Storage, Deletion &amp; Uninstalling</h2>
+        <p>All media files, edited outputs, and Private Vault files are stored only on your device and are never uploaded to the developer or any third party. You can delete individual files in the App at any time, or clear thumbnail and temporary caches in Settings. Deleting the App removes all local data in its sandbox. Files you saved to Photos are not affected and remain under your control in Photos.</p>
+        <h2>Children</h2>
+        <p>If you are under 14, please read this policy and use the App with guidance from a parent or guardian.</p>
+        <h2>Contact Us</h2>
+        <p>If you have questions about this Privacy Policy, please email <a href="mailto:woqinaid@126.com">woqinaid@126.com</a>.</p>
+        <footer>Links: <a href="support.html">Support</a> · <a href="/">Developer Home</a></footer>
+      </div>
+    </article>
+  </main>
+  <script>
+    const sel = document.getElementById('lang');
+    const key = 'qixing-lang';
+    const saved = localStorage.getItem(key);
+    if (saved) sel.value = saved;
+    function apply() {
+      localStorage.setItem(key, sel.value);
+      document.documentElement.lang = sel.value === 'en' ? 'en' : (sel.value === 'zh-Hant' ? 'zh-Hant' : 'zh-CN');
+      document.querySelectorAll('.lang').forEach(el => el.classList.toggle('active', el.dataset.lang === sel.value));
+    }
+    sel.addEventListener('change', apply); apply();
+  </script>
+</body>
+</html>
